@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # E-commerce Backend (Integrated)
 
@@ -34,3 +35,6 @@ Example Order Body:
  "productId":1,
  "quantity":2
 }
+=======
+# Ecommerce-microservice
+>>>>>>> 285e94f0ea71104619515ffb00bc4ae75779e5ce
